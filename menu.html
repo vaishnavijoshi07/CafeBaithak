@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Cafe Baithak, Almora</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>Cafe Baithak</h1>
+        <p class="tagline">Freshly Cooked Snacks, Meals &amp; Beverages</p>
+    </header>
+
+    <nav id="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="contact.html">Contact &amp; Inquiries</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Our Menu</h2>
+            <p>Select a category below to filter dishes, or browse the full menu.</p>
+
+            <!-- Interactive Filter Buttons (Powered by basic JS) -->
+            <div class="filter-buttons">
+                <button class="filter-btn active-btn" onclick="filterMenu('all', this)">All Items</button>
+                <button class="filter-btn" onclick="filterMenu('beverages', this)">Chai, Coffee &amp; Drinks</button>
+                <button class="filter-btn" onclick="filterMenu('momos', this)">Momos &amp; Chowmein</button>
+                <button class="filter-btn" onclick="filterMenu('sandwiches', this)">Sandwiches &amp; Burgers</button>
+                <button class="filter-btn" onclick="filterMenu('mains', this)">Pizzas &amp; Rice Dishes</button>
+            </div>
+
+            <table id="menu-table">
+                <thead>
+                    <tr>
+                        <th>Dish / Beverage</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Chai, Coffee & Drinks -->
+                    <tr class="menu-row beverages">
+                        <td><strong>Special Masala Chai</strong></td>
+                        <td>Freshly brewed Indian spiced tea</td>
+                        <td>&#8377;40</td>
+                    </tr>
+                    <tr class="menu-row beverages">
+                        <td><strong>Hot Coffee / Cappuccino</strong></td>
+                        <td>Freshly brewed comforting hill-town coffee</td>
+                        <td>&#8377;80</td>
+                    </tr>
+                    <tr class="menu-row beverages">
+                        <td><strong>Cold Coffee</strong></td>
+                        <td>Chilled creamy blended coffee</td>
+                        <td>&#8377;110</td>
+                    </tr>
+                    <tr class="menu-row beverages">
+                        <td><strong>Fresh Lime Soda (Sweet / Salted)</strong></td>
+                        <td>Guest-favorite refreshing citrus fizz</td>
+                        <td>&#8377;60</td>
+                    </tr>
+
+                    <!-- Momos & Chowmein -->
+                    <tr class="menu-row momos">
+                        <td><strong>Steamed Momos (8 pcs)</strong></td>
+                        <td>Soft dumplings served with house spicy red chutney</td>
+                        <td>&#8377;90</td>
+                    </tr>
+                    <tr class="menu-row momos">
+                        <td><strong>Crispy Fried / Pan-Fried Momos (8 pcs)</strong></td>
+                        <td>Golden-fried momos tossed in mild house spices</td>
+                        <td>&#8377;110</td>
+                    </tr>
+                    <tr class="menu-row momos">
+                        <td><strong>Classic Veg Chowmein</strong></td>
+                        <td>Wok-tossed noodles with crisp vegetables and sauces</td>
+                        <td>&#8377;110</td>
+                    </tr>
+                    <tr class="menu-row momos">
+                        <td><strong>Schezwan Hakka Noodles</strong></td>
+                        <td>Spicy garlic-chili tossed noodles</td>
+                        <td>&#8377;130</td>
+                    </tr>
+
+                    <!-- Sandwiches & Burgers -->
+                    <tr class="menu-row sandwiches">
+                        <td><strong>Grilled Veg Cheese Sandwich</strong></td>
+                        <td>Toasted bread layered with fresh veggies, herbs &amp; cheese</td>
+                        <td>&#8377;100</td>
+                    </tr>
+                    <tr class="menu-row sandwiches">
+                        <td><strong>Paneer Tikka Grilled Sandwich</strong></td>
+                        <td>Spiced cottage cheese filling grilled to a crisp finish</td>
+                        <td>&#8377;130</td>
+                    </tr>
+                    <tr class="menu-row sandwiches">
+                        <td><strong>Classic Crispy Veg Burger</strong></td>
+                        <td>Herb-potato patty with lettuce, tomatoes &amp; house mayo</td>
+                        <td>&#8377;110</td>
+                    </tr>
+                    <tr class="menu-row sandwiches">
+                        <td><strong>Double Cheese &amp; Corn Burger</strong></td>
+                        <td>Juicy burger topped with melted cheese and sweet corn</td>
+                        <td>&#8377;140</td>
+                    </tr>
+
+                    <!-- Pizzas & Rice Dishes -->
+                    <tr class="menu-row mains">
+                        <td><strong>Margherita Pizza (8-inch)</strong></td>
+                        <td>Tangy tomato basil sauce with melted mozzarella</td>
+                        <td>&#8377;190</td>
+                    </tr>
+                    <tr class="menu-row mains">
+                        <td><strong>Farmhouse Veggie Pizza (8-inch)</strong></td>
+                        <td>Topped with bell peppers, onions, mushrooms &amp; sweet corn</td>
+                        <td>&#8377;230</td>
+                    </tr>
+                    <tr class="menu-row mains">
+                        <td><strong>Veg Fried Rice</strong></td>
+                        <td>Fragrant wok-tossed rice with mixed vegetables</td>
+                        <td>&#8377;120</td>
+                    </tr>
+                    <tr class="menu-row mains">
+                        <td><strong>Chilli Paneer with Fried Rice Bowl</strong></td>
+                        <td>Hearty combo of saucy paneer and aromatic rice</td>
+                        <td>&#8377;170</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer id="main-footer">
+        <p><strong>Cafe Baithak</strong> &bull; Near Almora Book Depot, Mall Rd, Paltan Bazar, Dharanaula, Almora, Uttarakhand 263601</p>
+        <p>Phone: +91 6399632984 &bull; Mon&ndash;Sat: 11:30 AM &ndash; 8:00 PM (Closed Sundays)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
